@@ -21,8 +21,6 @@ O projeto busca incentivar práticas sustentáveis através da informação, aju
 - HTML5
 - CSS3
 - JavaScript
-- Font Awesome
-- Google Fonts (Poppins)
 
 ---
 
