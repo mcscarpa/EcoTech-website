@@ -27,7 +27,7 @@ O projeto busca incentivar práticas sustentáveis através da informação, aju
 # Estrutura do Projeto
 
 ```bash
-EcoTech/
+ecotech-website/
 │
 ├── index.html
 ├── infos.html
@@ -101,7 +101,7 @@ O descarte correto ajuda na reciclagem de materiais e reduz os impactos ambienta
 1. Clone este repositório:
 
 ```bash
-git clone https://github.com/seu-usuario/ecotech.git
+git clone https://github.com/maduaperes/ecotech-website.git
 ```
 
 2. Acesse a pasta do projeto:
@@ -127,7 +127,7 @@ cd ecotech
 
 # Autor
 
-Projeto desenvolvido para fins acadêmicos e de conscientização ambiental.
+Projeto desenvolvido por Madu Peres para fins acadêmicos e de conscientização ambiental.
 
 ---
 
